@@ -62,7 +62,7 @@ hw-ui/
   src/tokens/semantic.css     tier 2 meaning; the only tokens components read
   src/tokens/themes.css       dark · cloud family · compact density · touch: tier-2 overrides only
   src/base/                   reset, focus ring, typography, keyframes, reduced motion
-  src/components/<name>.css   one file per component (38, incl. icon.css, graph.css, stat.css, native-select.css)
+  src/components/<name>.css   one file per component (incl. icon.css, graph.css, stat.css, native-select.css)
   src/utilities/layout.css    container, stack, cluster, grid, app shell, show/hide
   src/utilities/motion.css    scroll reveal + entrance helpers
   src/js/<behaviour>.js       select, menu, tabs, dialog, tooltip, slider, reveal, toast
@@ -122,7 +122,7 @@ underline, rate, segmented choice, badges, current step). Keep that split.
 
 ## 5. Components: markup contracts
 
-Use exactly these structures; the CSS and JS depend on them. Sizes: `--sm` / `--lg` modifiers.
+Use exactly these structures; the CSS and JS depend on them. One exception in this product: write icons as `span.hw-icon`, not the `<i>` in the examples below. Sizes: `--sm` / `--lg` modifiers.
 
 **Buttons:** `<button class="hw-button hw-button--primary">` · variants `--primary --accent --secondary --ghost --danger --pill --icon --block` · `<a class="hw-link-cta">Learn more</a>` (red text + a drawn chevron that nudges on hover) · `<div class="hw-button-group" role="group">`.
 
